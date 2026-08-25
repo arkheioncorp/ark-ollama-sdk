@@ -97,7 +97,7 @@ async fn main() -> anyhow::Result<()> {
 ## 🏛️ Supported Models
 
 Compressed model weights are available on Hugging Face:
-- [`arkheioncorp/qwen2.5-coder-32b-arkcompact-gold`](https://huggingface.co/arkheioncorp/qwen2.5-coder-32b-arkcompact-gold) (32.76B parameters / 17.90 GB — 92.7% HumanEval)
+- [`arkheioncorp/qwen2.5-coder-32b-arkcompact-gold`]([https://huggingface.co/arkheioncorp/qwen2.5-coder-32b-arkcompact-gold](https://huggingface.co/Ooriginador/qwen2.5-coder-32b-arkcompact-gold)) (32.76B parameters / 17.90 GB — 92.7% HumanEval)
 - [`arkheioncorp/qwen2.5-3b-arkcompact-gold`](https://huggingface.co/arkheioncorp/qwen2.5-3b-arkcompact-gold) (3.09B parameters / 1.77 GB — Fast Speculative Draft)
 
 ---
